@@ -111,7 +111,7 @@ def derive_axis(polygon_local):
     # apex = point farthest from the centroid of the *other two* points'
     # midpoint pairing is ambiguous in general; for this triangle shape we
     # use: the apex is the vertex whose two edges to the others are most
-    # similar in length (the isoceles tip), found by trying each vertex.
+    # similar in length (the isosceles tip), found by trying each vertex.
     best_i, best_score = 0, float("inf")
     n = len(polygon_local)
     for i in range(n):

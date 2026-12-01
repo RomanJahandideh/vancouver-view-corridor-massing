@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Roman Jahandideh
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+SCOPE OF THIS LICENCE
+
+This licence applies only to Roman Jahandideh's original source code and
+documentation in this repository. It does not apply to, and grants no rights
+in, the third-party material listed below, which remains under its own terms
+and keeps its original attribution.
+
+- City of Vancouver material: data and regulatory content published by the City of Vancouver
+  (including zoning bylaw provisions and Open Data Portal records) belong to the City and are used under
+  their own terms, including the Open Government Licence - Vancouver where applicable. Values or text
+  derived from them in this repository are simplified for demonstration and are not official.
+- The view-corridor polygon embedded in the code and the generated .3dm file derive from the City of
+  Vancouver Open Data Portal dataset "view-cones" (Open Government Licence - Vancouver).
+- Run-time dependencies, not included here: rhino3dm (MIT, Robert McNeel & Associates), matplotlib
+  (matplotlib licence), and RhinoCommon / Grasshopper (proprietary, Robert McNeel & Associates; required
+  only for grasshopper_component.py inside Rhino).

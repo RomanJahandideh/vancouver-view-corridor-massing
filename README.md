@@ -54,7 +54,7 @@ The open dataset publishes corridor **geometry** (the polygon), not per-site **e
 ## How it works
 
 1. **Fetch real geometry.** The corridor polygon is pulled from the live Open Data API (falls back to a verified hard-coded copy of the same record if the network call fails, so the script stays runnable offline).
-2. **Derive the apex and sightline axis.** The vertex closest to being the isoceles tip of the corridor triangle is the apex; the axis runs from there toward the midpoint of the far edge.
+2. **Derive the apex and sightline axis.** The vertex closest to being the isosceles tip of the corridor triangle is the apex; the axis runs from there toward the midpoint of the far edge.
 3. **Zoning envelope.** The buildable footprint is the inward offset of the site polygon by a setback distance, via half-plane intersection, the same approach used and verified in [parametric-massing-generator](https://github.com/RomanJahandideh/parametric-massing-generator).
 4. **Per-floor corridor trim.** Because the geodetic ceiling is linear in distance-along-axis, checking a floor against it is a single half-plane clip. Applied floor by floor, this produces the stepped massing.
 5. **Design-space study.** `design_space_study.py` reuses these same functions to answer RQ1 and RQ2 above, rather than reimplementing the geometry a second time.
@@ -70,3 +70,8 @@ The open dataset publishes corridor **geometry** (the polygon), not per-site **e
 `ai_directed_recommendation.py` requires an `ANTHROPIC_API_KEY` and was not executed in the environment this repository was authored in (no key was available there); written against the documented Messages API and manually checked, but flagged as unexecuted rather than verified, the same honesty standard applied to the Grasshopper component above. The deterministic study it wraps stands on its own either way.
 
 See "How to test it" near the top of this README for the exact commands and what each one should print or produce.
+
+## Licence
+
+MIT, for Roman Jahandideh's original code and documentation only. City of Vancouver data and regulatory content,
+and third-party libraries, keep their own terms and attribution; see [LICENSE](LICENSE) for the full scope.
